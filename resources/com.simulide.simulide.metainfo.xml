@@ -9,7 +9,7 @@
   </developer>
 
   <metadata_license>CC0-1.0</metadata_license>
-  <project_license>GPL-3.0</project_license>
+  <project_license>AGPL-3.0-or-later</project_license>
 
   <description>
     <p>
@@ -42,13 +42,13 @@
 
   <content_rating type="oars-1.1" />
 
-  <url type="bugtracker">https://simulide.com/p/forum/forum/report-bugs/</url>
+  <url type="bugtracker">https://github.com/eeTools/SimulIDE-dev/issues</url>
   <url type="homepage">https://simulide.com</url>
-  <url type="donation">https://www.patreon.com/simulide</url>
+  <url type="donation">https://opencollective.com/simulide</url>
   <url type="contact">https://simulide.com/p/forum/</url>
   <url type="help">https://simulide.com/p/simulidekb/</url>
-  <url type="vcs-browser">https://launchpad.net/simulide/</url>
-  <url type="contribute">https://simulide.com/p/contribute/</url>
+  <url type="vcs-browser">https://github.com/eeTools/SimulIDE-dev</url>
+  <url type="contribute">https://github.com/eeTools/SimulIDE-dev?tab=contributing-ov-file</url>
 
   <screenshots>
     <screenshot type="default">
@@ -86,4 +86,3 @@
 
   <translation type="qt">simulide</translation>
 </component>
-
